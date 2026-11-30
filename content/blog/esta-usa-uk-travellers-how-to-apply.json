@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-30",
+  "updated": "2026-11-30",
+  "slug": "blog/esta-usa-uk-travellers-how-to-apply",
+  "type": "post",
+  "title": "ESTA for UK Travellers: How to Apply for the USA",
+  "description": "How UK travellers get an ESTA for the USA: who is eligible, passport rules, the new selfie requirement and how to avoid unofficial sites.",
+  "h1": "ESTA for UK travellers: how to apply for the USA",
+  "eyebrow": "Travel rules · USA",
+  "intro": "Most British holidaymakers heading to Florida, New York or California need an approved ESTA before they fly. This guide covers who needs one, what the UK government says about passports and eligibility, the newer selfie-photo requirement, and how to avoid paying a middleman, as of November 2026.",
+  "keywords": [
+    "esta for uk citizens",
+    "esta usa uk travellers",
+    "how to apply for esta",
+    "esta application official website",
+    "esta selfie photo requirement",
+    "do i need an esta for the usa",
+    "esta vs visa",
+    "esta passport validity",
+    "esta for florida holiday",
+    "esta mobile app",
+    "esta land border",
+    "esta eligibility"
+  ],
+  "cardText": "Who needs an ESTA for the USA, how to apply on the official site, the selfie rule and passport checks before you book.",
+  "sections": [
+    {
+      "h2": "Do I need an ESTA to visit the USA from the UK?",
+      "html": "<p>The UK is part of the US Visa Waiver Program, so most British citizens visiting for a holiday or short business trip travel on an <strong>ESTA</strong> (Electronic System for Travel Authorization) instead of applying for a visa. GOV.UK’s travel advice says you can apply on the official ESTA website or through the ESTA Mobile app on Android or iOS, and that travellers entering by <strong>land, sea or air</strong> will need an approved ESTA before applying for admission at a border post.</p><p>Plan it before you pay for flights. It is easy to do, but an ESTA is not guaranteed, and a refusal after you have booked is a costly surprise. If you are still comparing options, our <a href=\"/cheap-flights/\">cheap flights</a> page is a good place to start once your authorisation is sorted.</p>"
+    },
+    {
+      "h2": "Who may not be able to use an ESTA?",
+      "html": "<p>GOV.UK warns that you may not be able to apply if you:</p><ul><li>have been arrested (even without a conviction) or have a criminal record,</li><li>have been refused admission to, or deported from, the USA,</li><li>have previously overstayed under an ESTA,</li><li>were in Iran, Iraq, Libya, North Korea, Somalia, Sudan, Syria or Yemen on or after March 2011, or in Cuba on or after 12 January 2021.</li></ul><p>In those cases you may need to apply for a visa instead. The UK government also notes that travelling on an ESTA when you are ineligible can lead to detention and deportation, and that an ESTA may not cover all business travel, especially travel on behalf of a US company. If in doubt, check the official US guidance before you book.</p>"
+    },
+    {
+      "h2": "The ESTA selfie photo requirement",
+      "html": "<p>GOV.UK says that if your ESTA does not contain the <strong>selfie photograph</strong> now required by US Customs and Border Protection (CBP), you may need to apply for a new one. If you applied some time ago, log in to your ESTA account before you travel and check that your authorisation is still valid and shows what CBP requires.</p><p>Do this a few weeks before departure rather than at the airport. If you are hunting for a <a href=\"/last-minute-holidays/\">last-minute holiday</a>, apply as soon as you decide where you are going.</p>"
+    },
+    {
+      "h2": "Passport checks before you apply",
+      "html": "<p>GOV.UK’s advice is that your passport must be valid for the length of your planned stay. Many countries you transit through require at least six months’ remaining validity, so check the rules for every stop on your route. Your ESTA is linked to the passport you use to apply, so if you renew or change passports, check whether you need a new one.</p><p>On the return leg, British citizens must carry a valid British passport or certificate of entitlement. British-US dual nationals must use a US passport to enter and exit the USA. If you are also planning Europe trips, our guide to the <a href=\"/blog/passport-validity-europe-10-year-3-month-rule/\">10-year and 3-month passport rule</a> covers the European side.</p>"
+    },
+    {
+      "h2": "How to apply (and avoid unofficial sites)",
+      "html": "<p>Apply only through the official ESTA website run by CBP (esta.cbp.dhs.gov) or the official ESTA Mobile app. Search results often show paid third-party “application services” above the real site, so type the address in yourself. The fee and processing details can change, so read them on the official site on the day you apply rather than trusting a blog or an agent.</p><p>Have your passport, contact details and travel information to hand. Once approved, keep a record of your authorisation, and remember that a valid ESTA does not guarantee entry: GOV.UK notes the USA can change its travel conditions at any time without notice.</p>"
+    },
+    {
+      "h2": "Then book the trip",
+      "html": "<p>With your authorisation approved, you can compare [[link:cj6880275-search|flight prices to the USA]] and look at where to stay. Heading for theme parks? Our <a href=\"/destinations/orlando/\">Orlando guide</a> explains the area, and you can browse [[link:cj6248437-florida|Florida holiday deals]] from a UK travel agent.</p><p>[[button:cj6248437-florida|Compare Florida holiday deals]]</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is an ESTA a visa?",
+      "a": "No. An ESTA is an online travel authorisation for eligible Visa Waiver Program travellers, and a valid one does not guarantee entry. If you are not eligible, you may need to apply for a visa."
+    },
+    {
+      "q": "Can I get an ESTA on arrival at the airport?",
+      "a": "Plan to have it approved before you travel. GOV.UK says travellers need an approved ESTA before applying for admission, so apply well before departure and check your account for the selfie requirement."
+    },
+    {
+      "q": "Where do I apply for an ESTA?",
+      "a": "Use the official ESTA website run by US Customs and Border Protection or the official ESTA Mobile app. Check the current fee on the official site, and avoid third-party sites that add their own charge."
+    }
+  ],
+  "related": [
+    "cheap-flights"
+  ],
+  "sources": [
+    {
+      "title": "GOV.UK: USA travel advice, entry requirements",
+      "url": "https://www.gov.uk/foreign-travel-advice/usa/entry-requirements"
+    },
+    {
+      "title": "US CBP: Official ESTA application website",
+      "url": "https://esta.cbp.dhs.gov/"
+    }
+  ],
+  "image": {
+    "src": "https://images.unsplash.com/photo-1609184889514-656548112551",
+    "alt": "Orlando city skyline across a lake on a sunny day",
+    "credit": "Mick Haupt",
+    "creditUrl": "https://unsplash.com/@rocinante_11"
+  }
+}
