@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-02",
+  "updated": "2026-12-02",
+  "slug": "blog/fcdo-travel-advice-check-before-you-book",
+  "type": "post",
+  "title": "FCDO Travel Advice: What to Check Before You Book",
+  "description": "How to read FCDO travel advice before booking a trip: where to find it, what the warnings mean for your insurance and how to get updates by email.",
+  "h1": "FCDO travel advice: what to check before you book",
+  "eyebrow": "Travel planning · Safety",
+  "intro": "Before you pay a deposit, spend ten minutes on the UK Foreign, Commonwealth & Development Office (FCDO) travel advice page for your destination. It covers entry requirements, safety and security, health risks and local laws, and it can affect whether your travel insurance pays out. Here is how to use it, as of December 2026. US and EU travellers should check their own government’s equivalent advice too.",
+  "keywords": [
+    "fcdo travel advice",
+    "foreign office travel advice",
+    "gov.uk foreign travel advice",
+    "check travel advice before booking",
+    "fcdo advises against all but essential travel insurance",
+    "travel advice email alerts",
+    "is it safe to travel to",
+    "travel advice uk",
+    "state department travel advisories"
+  ],
+  "cardText": "How to read FCDO travel advice before you book, and why it matters for your insurance.",
+  "sections": [
+    {
+      "h2": "Where to find FCDO travel advice",
+      "html": "<p>The official advice lives at <a href=\"https://www.gov.uk/foreign-travel-advice\" rel=\"noopener\">gov.uk/foreign-travel-advice</a>. Pick your country from the alphabetical list or use the search box. Each country page covers <strong>entry requirements, safety and security, health risks and legal differences</strong>, so it is a one-stop check before you commit to a destination.</p><p>Read it before you book, not the night before you fly. If something looks wrong, such as new entry paperwork or a warning about part of the country, you still have time to change plans. Our guides to <a href=\"/blog/passport-validity-europe-10-year-3-month-rule/\">passport validity for Europe</a> and the <a href=\"/blog/esta-usa-uk-travellers-how-to-apply/\">US ESTA</a> go deeper on two common entry questions.</p>"
+    },
+    {
+      "h2": "What the warnings mean for your travel insurance",
+      "html": "<p>The FCDO tells travellers to buy appropriate travel insurance before they go, covering any existing health conditions and the activities you plan to do, and to read the small print and exclusions.</p><p>The point many people miss: if you travel somewhere the FCDO <strong>advises against all travel, or all but essential travel</strong>, your insurance may be invalidated, and many policies will not cover those destinations at all. Check your policy wording, and if your destination’s advice changes after you book, speak to your insurer and your travel provider before doing anything else.</p>"
+    },
+    {
+      "h2": "Get alerts so you hear about changes",
+      "html": "<p>Advice is updated as situations change. You can sign up for email updates for a specific country from its travel advice page, and there is also a link to sign up for alerts covering all countries. Sign up as soon as you book and keep the alerts running until you are home.</p><p>Save your insurance policy number and the insurer’s emergency number somewhere you can reach offline, and share them with the people you are travelling with and a contact at home, as the FCDO recommends.</p>"
+    },
+    {
+      "h2": "A simple pre-booking checklist",
+      "html": "<ul><li><strong>Read the country page</strong> for entry requirements, health and safety notes.</li><li><strong>Check any region-specific warnings</strong> if you are going beyond the main resorts or cities.</li><li><strong>Confirm your insurance</strong> covers the destination, your health conditions and your activities.</li><li><strong>Look at how you are booking.</strong> A package holiday carries different protections to separate flights and hotels; see our guide to <a href=\"/blog/protect-your-holiday-booking-atol-abta-credit-card/\">ATOL, ABTA and credit cards</a>.</li><li><strong>Set up alerts</strong> and re-check the page a week before you travel.</li></ul>"
+    },
+    {
+      "h2": "Comparing trips once the advice checks out",
+      "html": "<p>When the advice looks fine, compare options in one place: [[link:cj6248437-holidays|search package holidays]] or browse our <a href=\"/cheap-flights/\">cheap flights</a> and <a href=\"/hotel-deals/\">hotel deals</a> pages. Always read the booking terms for changes and cancellations first, because what happens to your money if advice changes depends on the terms you booked under.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is FCDO travel advice legally binding?",
+      "a": "No. It is guidance, not law. But travelling against advice that says all travel or all but essential travel should be avoided may invalidate your travel insurance, so check your policy."
+    },
+    {
+      "q": "How do I get FCDO travel updates by email?",
+      "a": "Open the travel advice page for your destination on GOV.UK and use its email sign-up option. There is also a link to sign up for alerts covering all countries."
+    },
+    {
+      "q": "When should I check the advice?",
+      "a": "Before you book, again soon after you buy insurance, and again shortly before you travel. Alerts will tell you about changes in between."
+    }
+  ],
+  "related": [],
+  "sources": [
+    {
+      "title": "GOV.UK: Foreign travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice"
+    },
+    {
+      "title": "GOV.UK (FCDO): Foreign travel insurance",
+      "url": "https://www.gov.uk/guidance/foreign-travel-insurance"
+    }
+  ],
+  "image": {
+    "src": "https://images.unsplash.com/photo-1558413203-528a11565bf4",
+    "alt": "Traveller pulling a suitcase on the way to a trip",
+    "credit": "Gabrielle Henderson",
+    "creditUrl": "https://unsplash.com/@gabriellefaithhenderson"
+  }
+}
