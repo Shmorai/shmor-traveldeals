@@ -25,7 +25,7 @@
   "sections": [
     {
       "h2": "Compare the total price, not the headline rate",
-      "html": "<p>Hotel prices can look very different depending on whether taxes and fees are included. In the US, many hotels add a <strong>resort or destination fee</strong> on top of the room rate. In many European cities, a local <strong>tourist or city tax</strong> is charged per person per night, often paid at the hotel. Always compare the final price for your stay.</p>\n<p>Booking sites such as [[link:cj6248437-hotels|TravelUp hotels]] let you check the total price for your dates; look for taxes and resort fees before you book.</p>\n<p>It’s worth checking the same hotel on more than one site: [[link:cj5275597-home|Hotels.com]] and [[link:cj5288967-home|Expedia]] sometimes differ on price, extras and cancellation terms.</p>"
+      "html": "<p>Hotel prices can look very different depending on whether taxes and fees are included. In the US, many hotels add a <strong>resort or destination fee</strong> on top of the room rate. In many European cities, a local <strong>tourist or city tax</strong> is charged per person per night, often paid at the hotel. Always compare the final price for your stay.</p>\n<p>Booking sites such as [[link:cj6248437-hotels|TravelUp hotels]] let you check the total price for your dates; look for taxes and resort fees before you book.</p>\n<p>It’s worth checking the same hotel on more than one site: [[link:cj5275597-home-td|Hotels.com]] and [[link:cj5288967-home-td|Expedia]] sometimes differ on price, extras and cancellation terms.</p>"
     },
     {
       "h2": "Refundable or non-refundable?",
@@ -63,8 +63,8 @@
   ],
   "partners": [
     "cj6248437-hotels",
-    "cj5275597-home",
-    "cj5288967-home"
+    "cj5275597-home-td",
+    "cj5288967-home-td"
   ],
   "partnersTitle": "Search and book with our travel partners"
 }
