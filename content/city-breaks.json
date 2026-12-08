@@ -37,7 +37,7 @@
     },
     {
       "h2": "Make the most of a short trip",
-      "html": "<ul><li>Stay central, so you spend less time travelling across the city.</li>\n<li>Look at transport passes or city cards that bundle travel and attractions.</li>\n<li>Book popular attractions ahead to skip the queues.</li>\n<li>Travel light with a cabin bag on short trips to avoid fees and waiting.</li></ul>"
+      "html": "<ul><li>Stay central, so you spend less time travelling across the city.</li>\n<li>Look at transport passes or city cards that bundle travel and attractions.</li>\n<li>Book popular attractions ahead to skip the queues.</li>\n<li>Travel light with a cabin bag on short trips to avoid fees and waiting.</li></ul>\n[[button:cj5288967-citybreaks|See city breaks at Expedia]]"
     }
   ],
   "faqs": [
@@ -62,7 +62,8 @@
   ],
   "partners": [
     "cj6248437-holidays",
-    "cj6248437-flights"
+    "cj6248437-flights",
+    "cj5288967-citybreaks"
   ],
   "partnersTitle": "Search and book with our travel partners"
 }

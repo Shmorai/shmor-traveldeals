@@ -22,7 +22,7 @@
   "sections": [
     {
       "h2": "What is a package holiday?",
-      "html": "<p>A package holiday combines at least two travel services, usually flights and accommodation, sold together. Many packages also include airport transfers and a board basis such as half board or <a href=\"/all-inclusive-holidays/\">all-inclusive</a>.</p>\n[[banner:cj6248437-b-holidays-300]]"
+      "html": "<p>A package holiday combines at least two travel services, usually flights and accommodation, sold together. Many packages also include airport transfers and a board basis such as half board or <a href=\"/all-inclusive-holidays/\">all-inclusive</a>.</p>\n[[banner:cj6248437-b-holidays-300]]\n<p>Package sites such as [[link:cj5288967-packages|Expedia]] let you price a flight + hotel together and compare it with booking each part on its own.</p>"
     },
     {
       "h2": "How packages can protect you",
@@ -71,7 +71,8 @@
     "blog/passport-validity-europe-10-year-3-month-rule"
   ],
   "partners": [
-    "cj6248437-holidays"
+    "cj6248437-holidays",
+    "cj5288967-packages"
   ],
   "partnersTitle": "Search and book with our travel partners"
 }
