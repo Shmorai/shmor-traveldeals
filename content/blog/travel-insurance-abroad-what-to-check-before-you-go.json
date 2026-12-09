@@ -65,7 +65,9 @@
       "a": "Usually not. GOV.UK notes winter sports, jet skiing, bungee jumping and skydiving are normally excluded from standard policies, so add the cover you need."
     }
   ],
-  "related": [],
+  "related": [
+    "blog/taking-medicines-abroad-uk-controlled-drugs-rules"
+  ],
   "sources": [
     {
       "title": "GOV.UK: Foreign travel insurance",

@@ -56,7 +56,9 @@
       "a": "Before you book, again soon after you buy insurance, and again shortly before you travel. Alerts will tell you about changes in between."
     }
   ],
-  "related": [],
+  "related": [
+    "blog/taking-medicines-abroad-uk-controlled-drugs-rules"
+  ],
   "sources": [
     {
       "title": "GOV.UK: Foreign travel advice",
