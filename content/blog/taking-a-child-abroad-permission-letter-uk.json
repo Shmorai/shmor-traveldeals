@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-11",
+  "updated": "2026-12-11",
+  "slug": "blog/taking-a-child-abroad-permission-letter-uk",
+  "type": "post",
+  "title": "Taking a Child Abroad: Permission and Paperwork",
+  "description": "Taking a child abroad from the UK? What GOV.UK says about permission from parents, consent letters, birth certificates and different surnames.",
+  "h1": "Taking a child abroad: permission, consent letters and paperwork",
+  "eyebrow": "Before you go · Family travel",
+  "intro": "Booking a family holiday is the easy part. Before you travel, you also need to be sure you have the right to take the child abroad, and that you can prove it if someone asks at the airport. This guide sums up what GOV.UK says, as of December 2026. It is general information, not legal advice: if your situation is complicated, speak to a solicitor.",
+  "keywords": [
+    "taking a child abroad",
+    "permission to take child abroad uk",
+    "consent letter travelling with child",
+    "travelling with a child different surname",
+    "child travel consent letter",
+    "parental responsibility travel abroad",
+    "travelling abroad with grandchildren",
+    "travel with child without both parents",
+    "documents to travel with a child",
+    "family holiday paperwork"
+  ],
+  "cardText": "What GOV.UK says about permission, letters and proof when you take a child abroad.",
+  "sections": [
+    {
+      "h2": "Who needs to give permission to take a child abroad?",
+      "html": "<p>GOV.UK says that anyone taking a child abroad needs the permission of <strong>everyone with parental responsibility</strong> for that child, or the permission of a court. Taking a child abroad without that permission can be treated as child abduction, so it is worth sorting out well before you book.</p><p>Mothers automatically have parental responsibility. Others, such as a father or a step-parent, may also have it, and if they do they must agree to the trip even if they are not travelling. If you are unsure who has parental responsibility for your child, GOV.UK has a separate page on parental rights and responsibilities, and a solicitor can advise on your own case.</p>"
+    },
+    {
+      "h2": "What documents should you carry?",
+      "html": "<p>GOV.UK lists three things worth having with you:</p><ul><li><strong>A letter of permission</strong> from the person with parental responsibility. GOV.UK says this is usually enough, and that you may be asked for it at a UK or foreign border or if someone disputes the trip. It should include that person's contact details and details of the trip.</li><li><strong>Proof of your relationship</strong> to the child, such as a birth or adoption certificate.</li><li><strong>A marriage or divorce certificate</strong> if you are a single parent whose surname is different from the child's.</li></ul><p>Keep these with the passports in your hand luggage, not in a checked bag. Useful details to put in the letter are the child's full name and passport number, the dates and destination, where you will stay and a phone number or email for the person giving permission. GOV.UK does not provide a template, so this is a sensible checklist rather than an official form.</p>"
+    },
+    {
+      "h2": "Travelling with a child who has a different surname",
+      "html": "<p>A different surname is not a problem in itself, but it is the situation where airline and border staff are most likely to ask questions. The birth certificate, plus a marriage or divorce certificate that links the names, are the documents GOV.UK points to. Carry the originals or good copies, and the permission letter if anyone else holds parental responsibility.</p><p>Passports also matter: check validity before you book, using our guide to the <a href=\"/blog/passport-validity-europe-10-year-3-month-rule/\">passport validity rules for Europe</a>.</p>"
+    },
+    {
+      "h2": "Court orders and the 28-day rule",
+      "html": "<p>GOV.UK says you can take a child abroad for up to <strong>28 days</strong> without the other parent's permission if a child arrangement order says the child lives with you. That does not apply if a court order says you cannot take the child abroad. If you cannot get permission from everyone with parental responsibility, you can apply to a court, and GOV.UK recommends getting legal advice. Apply early, because you will need to give trip details such as departure and return dates.</p>"
+    },
+    {
+      "h2": "Check the destination, then book",
+      "html": "<p>Rules can differ by country, including the age at which someone counts as a child. GOV.UK suggests contacting the embassy or consular office of the country you are visiting to find out. Our guide to <a href=\"/blog/fcdo-travel-advice-check-before-you-book/\">FCDO travel advice</a> shows where to find entry requirements, and the <a href=\"/blog/travel-insurance-abroad-what-to-check-before-you-go/\">travel insurance checklist</a> helps you cover the whole family.</p><p>Once the paperwork is in hand, you can look at <a href=\"/family-holidays/\">family holiday ideas</a> or [[link:cj6248437-holidays|compare package holidays for the whole family]]. [[button:cj6248437-holidays|Search family holidays]]</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need a letter to take my child abroad if I am their parent?",
+      "a": "GOV.UK says you need the permission of everyone with parental responsibility. A letter of permission from anyone with parental responsibility who is not travelling is usually enough, and you may be asked for it at a border."
+    },
+    {
+      "q": "Can I take my child abroad for up to 28 days without the other parent's consent?",
+      "a": "GOV.UK says you can if a child arrangement order says the child lives with you, unless a court order says you cannot take the child abroad. Check the wording of your own order and take advice if unsure."
+    },
+    {
+      "q": "What if the other parent will not agree?",
+      "a": "You must apply to a court for permission. GOV.UK recommends finding a solicitor for legal advice, and you will need to give trip details such as dates and contact details."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GOV.UK: Taking a child abroad: permission",
+      "url": "https://www.gov.uk/permission-take-child-abroad"
+    }
+  ],
+  "image": {
+    "src": "https://images.unsplash.com/photo-1693020077268-1a3b572103c1",
+    "alt": "Family walking along the beach at sunset",
+    "credit": "Aliko Sunawang",
+    "creditUrl": "https://unsplash.com/@sunawang"
+  },
+  "related": []
+}
