@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-14",
+  "updated": "2026-12-14",
+  "slug": "blog/power-banks-on-planes-uk-rules-100wh-two-limit",
+  "type": "post",
+  "title": "Power Banks on Planes: UK Rules and the 100Wh Limit",
+  "description": "Can you take a power bank on a plane? What the UK CAA says about the 100Wh limit, two per person, hand luggage only and not charging on board.",
+  "h1": "Power banks on planes: the UK rules on 100Wh, two per person and hand luggage",
+  "eyebrow": "Before you fly · Packing",
+  "intro": "Almost everyone flies with a power bank now, and it is one of the items airport staff look at most closely. The UK Civil Aviation Authority (CAA) publishes the rules for lithium batteries in baggage, and they are short: keep power banks in your hand luggage, check the watt-hour (Wh) rating, and do not charge them or use them to charge your phone on board. This guide sums up the CAA's advice as of December 2026. Airlines can set stricter rules, so always check your own carrier before you pack.",
+  "keywords": [
+    "power bank on plane",
+    "power bank on plane uk rules",
+    "can i take a power bank in hand luggage",
+    "power bank checked luggage",
+    "power bank 100wh limit",
+    "how many power banks on a plane",
+    "can i use a power bank on a plane",
+    "lithium battery hand luggage uk",
+    "portable charger flight rules",
+    "power bank mah to wh"
+  ],
+  "cardText": "What the UK CAA says about power banks: hand luggage only, 100Wh, two per person.",
+  "sections": [
+    {
+      "h2": "Can you take a power bank on a plane?",
+      "html": "<p>Yes. The CAA's safety advice on what to pack lists power banks as allowed on a flight, but only in your <strong>cabin (hand) baggage</strong>, not in a bag you put in the hold. Lithium batteries can overheat, and a fire in the cabin can be reached and dealt with by the crew, which is why the rules point to hand luggage.</p><p>Spare lithium batteries for cameras and other devices follow a similar rule: carry them in your cabin bag and protect each one against short circuits, for example by keeping it in its original retail packaging, taping over exposed terminals or putting it in its own plastic bag or pouch.</p>"
+    },
+    {
+      "h2": "The 100Wh limit and the two-power-bank limit",
+      "html": "<p>The CAA's guidance sets out these conditions for power banks:</p><ul><li><strong>Up to 100Wh</strong> (lithium-ion) is allowed without the airline's approval.</li><li><strong>Over 100Wh and up to 160Wh</strong> needs approval from the airline (the \"operator\") before you travel.</li><li><strong>No more than two</strong> power banks per person.</li><li>A power bank <strong>must not be recharged on board</strong> the aircraft.</li><li>It <strong>should not be used to recharge another device</strong>, such as your phone, while on board.</li></ul><p>The CAA's table does not list a limit above 160Wh for power banks, so if yours is bigger than that, speak to your airline before you leave home rather than turn up at security.</p>"
+    },
+    {
+      "h2": "How to work out the Wh on your power bank",
+      "html": "<p>Most power banks have the Wh figure printed on them. If yours only shows milliamp hours (mAh), the CAA gives the sum: divide the mAh by 1,000 to get amp hours (Ah), then multiply by the battery's nominal voltage (V): <strong>Ah × V = Wh</strong>. The CAA's own example for the first step is 4,400mAh ÷ 1,000 = 4.4Ah.</p><p>As an illustration only: a 10,000mAh pack is 10Ah, so at a nominal 3.7V it would be 37Wh, well under 100Wh. Use the voltage printed on your own battery, not a guess. If you cannot find a rating on the casing or the box, a power bank you cannot show is more likely to be questioned at security, so carry the packaging or a photo of the label where you can.</p>"
+    },
+    {
+      "h2": "Using your phone on the plane without the power bank",
+      "html": "<p>Because the CAA advises against using a power bank to charge devices in flight, plan your charging around the flight rather than during it. Charge your phone, tablet and power bank fully at home or in the departure lounge, and keep your <a href=\"/blog/uk-airport-liquids-rule-100ml-2-litres/\">liquids bag</a> and chargers together in a cabin bag where you can reach them at security. Some airlines also have seat power or USB sockets, but that varies by aircraft and fare, so check the airline's own information.</p><p>Download boarding passes, hotel details and offline maps before you leave, so a low battery on the way home is an annoyance rather than a problem. If you are booking a trip with a connection, [[link:cj6248437-flights|compare flights at TravelUp]] and allow enough time between legs to find a charging point.</p>"
+    },
+    {
+      "h2": "Check your airline's own rules before you fly",
+      "html": "<p>The CAA's guidance is the UK baseline, but each airline decides what it will carry and can add conditions, and the airport security and airline rules for the country you are flying from or to may differ. Check the airline's \"dangerous goods\" or \"what you can take\" page before you travel, particularly for a power bank above 100Wh or a trip with several operators. Our <a href=\"/cheap-flights/\">cheap flights guide</a> explains how to compare cabin-bag allowances, and the <a href=\"/blog/taking-medicines-abroad-uk-controlled-drugs-rules/\">medicines abroad guide</a> covers another thing worth checking before you pack. [[button:cj6248437-flights|Compare flights]]</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I put a power bank in my checked bag?",
+      "a": "No. The CAA's advice is to carry power banks in your cabin baggage. Spare lithium batteries should also go in hand luggage, each protected against short circuits."
+    },
+    {
+      "q": "How many power banks can I take on a plane?",
+      "a": "The CAA says no more than two power banks per person, each up to 100Wh without airline approval. A power bank over 100Wh and up to 160Wh needs the airline's approval first."
+    },
+    {
+      "q": "Can I charge my phone from a power bank during a flight?",
+      "a": "The CAA says a power bank must not be recharged on board and should not be used to recharge a portable electronic device while on board. Charge everything before you fly, and check the airline's own policy."
+    },
+    {
+      "q": "How do I convert mAh to Wh?",
+      "a": "Divide the mAh by 1,000 to get Ah, then multiply by the battery's nominal voltage: Ah × V = Wh. The CAA explains this on its safety advice page, and many power banks also print the Wh rating."
+    }
+  ],
+  "sources": [
+    {
+      "title": "UK Civil Aviation Authority: Safety advice on what to pack (batteries and power banks)",
+      "url": "https://www.caa.co.uk/air-passengers/about-your-trip/baggage/safety-advice-on-what-to-pack/"
+    }
+  ],
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Alicante_Airport_Departures_June_2024.jpg/1920px-Alicante_Airport_Departures_June_2024.jpg",
+    "alt": "Passengers and check-in desks in the departures hall of an airport terminal",
+    "credit": "CybJubal / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Alicante_Airport_Departures_June_2024.jpg"
+  },
+  "related": ["blog/uk-airport-liquids-rule-100ml-2-litres", "cheap-flights"]
+}
